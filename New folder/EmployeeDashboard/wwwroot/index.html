@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Dashboard</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <script type="module" crossorigin src="/assets/index-DoOtslnH.js"></script>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+        <span>People</span>
+      </div>
+      <div class="header-stats">
+        <div class="stat"><span id="stat-total">—</span><label>Employees</label></div>
+        <div class="stat"><span id="stat-depts">—</span><label>Departments</label></div>
+        <div class="stat"><span id="stat-avg-salary">—</span><label>Avg Salary</label></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="toolbar-inner">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+        <input id="search-input" type="search" placeholder="Search by name or skill…" />
+      </div>
+      <div id="dept-bar"></div>
+      <span id="result-count"></span>
+    </div>
+  </div>
+
+  <div class="layout">
+    <main id="card-grid"></main>
+
+    <aside id="detail-panel">
+      <div class="detail-empty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+        </svg>
+        <p>Select an employee to view details</p>
+      </div>
+      <div id="detail-content" class="detail-content hidden"></div>
+    </aside>
+  </div>
+
+  <div id="loading"><div class="spinner"></div></div>
+
+</body>
+</html>

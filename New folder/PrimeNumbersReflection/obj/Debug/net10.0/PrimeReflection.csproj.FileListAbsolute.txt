@@ -1,0 +1,14 @@
+C:\Users\27782\Downloads\PrimeReflection\bin\Debug\net10.0\PrimeReflection.exe
+C:\Users\27782\Downloads\PrimeReflection\bin\Debug\net10.0\PrimeReflection.deps.json
+C:\Users\27782\Downloads\PrimeReflection\bin\Debug\net10.0\PrimeReflection.runtimeconfig.json
+C:\Users\27782\Downloads\PrimeReflection\bin\Debug\net10.0\PrimeReflection.dll
+C:\Users\27782\Downloads\PrimeReflection\bin\Debug\net10.0\PrimeReflection.pdb
+C:\Users\27782\Downloads\PrimeReflection\obj\Debug\net10.0\PrimeReflection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27782\Downloads\PrimeReflection\obj\Debug\net10.0\PrimeReflection.AssemblyInfoInputs.cache
+C:\Users\27782\Downloads\PrimeReflection\obj\Debug\net10.0\PrimeReflection.AssemblyInfo.cs
+C:\Users\27782\Downloads\PrimeReflection\obj\Debug\net10.0\PrimeReflection.csproj.CoreCompileInputs.cache
+C:\Users\27782\Downloads\PrimeReflection\obj\Debug\net10.0\PrimeReflection.dll
+C:\Users\27782\Downloads\PrimeReflection\obj\Debug\net10.0\refint\PrimeReflection.dll
+C:\Users\27782\Downloads\PrimeReflection\obj\Debug\net10.0\PrimeReflection.pdb
+C:\Users\27782\Downloads\PrimeReflection\obj\Debug\net10.0\PrimeReflection.genruntimeconfig.cache
+C:\Users\27782\Downloads\PrimeReflection\obj\Debug\net10.0\ref\PrimeReflection.dll

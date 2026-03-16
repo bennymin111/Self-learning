@@ -1,0 +1,14 @@
+C:\Users\27782\Downloads\PrimeNumbersReflection\bin\Debug\net10.0\PrimeNumbersReflection.exe
+C:\Users\27782\Downloads\PrimeNumbersReflection\bin\Debug\net10.0\PrimeNumbersReflection.deps.json
+C:\Users\27782\Downloads\PrimeNumbersReflection\bin\Debug\net10.0\PrimeNumbersReflection.runtimeconfig.json
+C:\Users\27782\Downloads\PrimeNumbersReflection\bin\Debug\net10.0\PrimeNumbersReflection.dll
+C:\Users\27782\Downloads\PrimeNumbersReflection\bin\Debug\net10.0\PrimeNumbersReflection.pdb
+C:\Users\27782\Downloads\PrimeNumbersReflection\obj\Debug\net10.0\PrimeNumbersReflection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\27782\Downloads\PrimeNumbersReflection\obj\Debug\net10.0\PrimeNumbersReflection.AssemblyInfoInputs.cache
+C:\Users\27782\Downloads\PrimeNumbersReflection\obj\Debug\net10.0\PrimeNumbersReflection.AssemblyInfo.cs
+C:\Users\27782\Downloads\PrimeNumbersReflection\obj\Debug\net10.0\PrimeNumbersReflection.csproj.CoreCompileInputs.cache
+C:\Users\27782\Downloads\PrimeNumbersReflection\obj\Debug\net10.0\PrimeNumbersReflection.dll
+C:\Users\27782\Downloads\PrimeNumbersReflection\obj\Debug\net10.0\refint\PrimeNumbersReflection.dll
+C:\Users\27782\Downloads\PrimeNumbersReflection\obj\Debug\net10.0\PrimeNumbersReflection.pdb
+C:\Users\27782\Downloads\PrimeNumbersReflection\obj\Debug\net10.0\PrimeNumbersReflection.genruntimeconfig.cache
+C:\Users\27782\Downloads\PrimeNumbersReflection\obj\Debug\net10.0\ref\PrimeNumbersReflection.dll

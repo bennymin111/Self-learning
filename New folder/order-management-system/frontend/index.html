@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Management System</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="app-header">
+        <h1>Order Management System</h1>
+        <nav class="tabs">
+          <button class="tab active" data-tab="customers">Customers</button>
+          <button class="tab" data-tab="products">Products</button>
+          <button class="tab" data-tab="orders">Orders</button>
+        </nav>
+      </header>
+      <main class="app-main">
+        <section id="tab-customers" class="tab-panel active"></section>
+        <section id="tab-products" class="tab-panel"></section>
+        <section id="tab-orders" class="tab-panel"></section>
+      </main>
+      <div id="notifications" class="notifications"></div>
+      <footer class="app-footer">
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

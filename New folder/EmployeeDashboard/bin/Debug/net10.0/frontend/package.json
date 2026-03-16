@@ -1,0 +1,13 @@
+{
+  "name": "employee-dashboard-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "dev":     "vite",
+    "build":   "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vite": "^6.0.0"
+  }
+}

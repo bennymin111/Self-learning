@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Oms.Api/Oms.Api.csproj" />
+    <Project Path="src/Oms.Application/Oms.Application.csproj" />
+    <Project Path="src/Oms.Domain/Oms.Domain.csproj" />
+    <Project Path="src/Oms.Infrastructure/Oms.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Oms.Application.Tests/Oms.Application.Tests.csproj" />
+    <Project Path="tests/Oms.Domain.Tests/Oms.Domain.Tests.csproj" />
+    <Project Path="tests/Oms.Infrastructure.Tests/Oms.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
