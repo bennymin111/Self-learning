@@ -1,0 +1,17 @@
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\bin\Debug\net8.0\TodoApp.Infrastructure.deps.json
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\bin\Debug\net8.0\TodoApp.Infrastructure.runtimeconfig.json
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\bin\Debug\net8.0\TodoApp.Infrastructure.dll
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\bin\Debug\net8.0\TodoApp.Infrastructure.pdb
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\bin\Debug\net8.0\TodoApp.Domain.dll
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\bin\Debug\net8.0\TodoApp.Domain.pdb
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\obj\Debug\net8.0\TodoApp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\obj\Debug\net8.0\TodoApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\obj\Debug\net8.0\TodoApp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\obj\Debug\net8.0\TodoApp.Infrastructure.AssemblyInfo.cs
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\obj\Debug\net8.0\TodoApp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\obj\Debug\net8.0\TodoApp..D6B2378B.Up2Date
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\obj\Debug\net8.0\TodoApp.Infrastructure.dll
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\obj\Debug\net8.0\refint\TodoApp.Infrastructure.dll
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\obj\Debug\net8.0\TodoApp.Infrastructure.pdb
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\obj\Debug\net8.0\TodoApp.Infrastructure.genruntimeconfig.cache
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.Infrastructure\obj\Debug\net8.0\ref\TodoApp.Infrastructure.dll

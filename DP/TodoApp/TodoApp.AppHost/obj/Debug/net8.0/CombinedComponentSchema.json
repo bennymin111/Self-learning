@@ -1,0 +1,107 @@
+{
+  "definitions": {
+    "logLevel": {
+      "properties": {
+        "Microsoft.Extensions.Configuration.AzureAppConfiguration.Refresh": {
+          "$ref": "#/definitions/logLevelThreshold"
+        }
+      }
+    }
+  },
+  "properties": {
+    "Aspire": {
+      "type": "object",
+      "properties": {
+        "Microsoft": {
+          "type": "object",
+          "properties": {
+            "Extensions": {
+              "type": "object",
+              "properties": {
+                "Configuration": {
+                  "type": "object",
+                  "properties": {
+                    "AzureAppConfiguration": {
+                      "type": "object",
+                      "properties": {
+                        "ConnectionString": {
+                          "type": "string",
+                          "description": "Gets or sets the connection string used to connect to the App Configuration service."
+                        },
+                        "DisableHealthChecks": {
+                          "type": "boolean",
+                          "description": "Gets or sets a boolean value that indicates whether the App Configuration provider health check is disabled or not.",
+                          "default": false
+                        },
+                        "DisableTracing": {
+                          "type": "boolean",
+                          "description": "Gets or sets a boolean value that indicates whether the OpenTelemetry tracing is disabled or not.",
+                          "default": false
+                        },
+                        "Endpoint": {
+                          "type": "string",
+                          "format": "uri",
+                          "description": "A \u0027System.Uri\u0027 to the App Configuration store on which the client operates. Appears as \u0022Endpoint\u0022 in the Azure portal. This is likely to be similar to \u0022https://{store_name}.azconfig.io\u0022."
+                        },
+                        "Optional": {
+                          "type": "boolean",
+                          "description": "Determines the behavior of the App Configuration provider when an exception occurs while loading data from server. If false, the exception is thrown. If true, the exception is suppressed and no configuration values are populated from Azure App Configuration."
+                        }
+                      },
+                      "description": "Provides the client configuration settings for connecting to Azure App Configuration."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Azure": {
+      "description": "Azure provisioning information. This section is used to create Azure resources for the app.",
+      "type": "object",
+      "properties": {
+        "SubscriptionId": {
+          "description": "Azure Subscription Id that will be used to host the resources.",
+          "type": "string"
+        },
+        "ResourceGroup": {
+          "description": "Azure Resource Group name where to create resources.",
+          "type": "string"
+        },
+        "ResourceGroupPrefix": {
+          "description": "Azure Resource Group prefix used in resource groups names created.",
+          "type": "string"
+        },
+        "AllowResourceGroupCreation": {
+          "description": "Flag that shows if it is allowed to create a resource group if not exists. Defaults to false if ResourceGroup is provided.",
+          "type": "boolean"
+        },
+        "Location": {
+          "description": "Azure Location that will be used to create resources.",
+          "type": "string"
+        },
+        "CredentialSource": {
+          "description": "Configures which Azure credential to use for provisioning.",
+          "enum": [
+            "AzureCli",
+            "AzurePowerShell",
+            "VisualStudio",
+            "VisualStudioCode",
+            "AzureDeveloperCli",
+            "InteractiveBrowser",
+            "Default"
+          ],
+          "default": "Default"
+        }
+      }
+    },
+    "Parameters": {
+      "description": ".NET Aspire parameter configuration. A parameter\u0027s value will be retrieved from the property with the same name.",
+      "type": "object"
+    }
+  },
+  "type": "object",
+  "SourceSegments": "C:\\Users\\sazib\\.nuget\\packages\\aspire.microsoft.extensions.configuration.azureappconfiguration\\13.1.2\\ConfigurationSchema.json;C:\\Users\\sazib\\.nuget\\packages\\aspire.hosting.azure\\13.1.2\\AspireAzureConfigurationSchema.json;C:\\Users\\sazib\\.nuget\\packages\\aspire.hosting.apphost\\13.1.2\\AspireAppHostConfiguration.json"
+}

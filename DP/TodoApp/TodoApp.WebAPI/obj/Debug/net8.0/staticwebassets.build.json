@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "/fbVWc2dO+5ke42Bg8ItidYSyI1YhKaU7dASftSVs5c=",
+  "Source": "TodoApp.WebAPI",
+  "BasePath": "_content/TodoApp.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

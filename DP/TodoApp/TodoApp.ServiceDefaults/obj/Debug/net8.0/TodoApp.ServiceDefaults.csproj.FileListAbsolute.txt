@@ -1,0 +1,12 @@
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\bin\Debug\net8.0\TodoApp.ServiceDefaults.deps.json
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\bin\Debug\net8.0\TodoApp.ServiceDefaults.dll
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\bin\Debug\net8.0\TodoApp.ServiceDefaults.pdb
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\obj\Debug\net8.0\TodoApp.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\obj\Debug\net8.0\TodoApp.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\obj\Debug\net8.0\TodoApp.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\obj\Debug\net8.0\TodoApp.ServiceDefaults.AssemblyInfo.cs
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\obj\Debug\net8.0\TodoApp.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\obj\Debug\net8.0\TodoApp.ServiceDefaults.dll
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\obj\Debug\net8.0\refint\TodoApp.ServiceDefaults.dll
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\obj\Debug\net8.0\TodoApp.ServiceDefaults.pdb
+C:\Users\sazib\source\repos\New folder\TodoApp\TodoApp.ServiceDefaults\obj\Debug\net8.0\ref\TodoApp.ServiceDefaults.dll

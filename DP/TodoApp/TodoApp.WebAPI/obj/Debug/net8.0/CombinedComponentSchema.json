@@ -1,0 +1,134 @@
+{
+  "definitions": {
+    "logLevel": {
+      "properties": {
+        "Microsoft.Extensions.Configuration.AzureAppConfiguration.Refresh": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore.ChangeTracking": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore.Database": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore.Database.Command": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore.Database.Connection": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore.Database.Transaction": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore.Infrastructure": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore.Migrations": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore.Model": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore.Model.Validation": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore.Query": {
+          "$ref": "#/definitions/logLevelThreshold"
+        },
+        "Microsoft.EntityFrameworkCore.Update": {
+          "$ref": "#/definitions/logLevelThreshold"
+        }
+      }
+    }
+  },
+  "properties": {
+    "Aspire": {
+      "type": "object",
+      "properties": {
+        "Microsoft": {
+          "type": "object",
+          "properties": {
+            "Extensions": {
+              "type": "object",
+              "properties": {
+                "Configuration": {
+                  "type": "object",
+                  "properties": {
+                    "AzureAppConfiguration": {
+                      "type": "object",
+                      "properties": {
+                        "ConnectionString": {
+                          "type": "string",
+                          "description": "Gets or sets the connection string used to connect to the App Configuration service."
+                        },
+                        "DisableHealthChecks": {
+                          "type": "boolean",
+                          "description": "Gets or sets a boolean value that indicates whether the App Configuration provider health check is disabled or not.",
+                          "default": false
+                        },
+                        "DisableTracing": {
+                          "type": "boolean",
+                          "description": "Gets or sets a boolean value that indicates whether the OpenTelemetry tracing is disabled or not.",
+                          "default": false
+                        },
+                        "Endpoint": {
+                          "type": "string",
+                          "format": "uri",
+                          "description": "A \u0027System.Uri\u0027 to the App Configuration store on which the client operates. Appears as \u0022Endpoint\u0022 in the Azure portal. This is likely to be similar to \u0022https://{store_name}.azconfig.io\u0022."
+                        },
+                        "Optional": {
+                          "type": "boolean",
+                          "description": "Determines the behavior of the App Configuration provider when an exception occurs while loading data from server. If false, the exception is thrown. If true, the exception is suppressed and no configuration values are populated from Azure App Configuration."
+                        }
+                      },
+                      "description": "Provides the client configuration settings for connecting to Azure App Configuration."
+                    }
+                  }
+                }
+              }
+            },
+            "EntityFrameworkCore": {
+              "type": "object",
+              "properties": {
+                "SqlServer": {
+                  "type": "object",
+                  "properties": {
+                    "CommandTimeout": {
+                      "type": "integer",
+                      "description": "Gets or sets the time in seconds to wait for the command to execute."
+                    },
+                    "ConnectionString": {
+                      "type": "string",
+                      "description": "The connection string of the SQL server database to connect to."
+                    },
+                    "DisableHealthChecks": {
+                      "type": "boolean",
+                      "description": "Gets or sets a boolean value that indicates whether the database health check is disabled or not.",
+                      "default": false
+                    },
+                    "DisableRetry": {
+                      "type": "boolean",
+                      "description": "Gets or sets whether retries should be disabled.",
+                      "default": false
+                    },
+                    "DisableTracing": {
+                      "type": "boolean",
+                      "description": "Gets or sets a boolean value that indicates whether the OpenTelemetry tracing is disabled or not.",
+                      "default": false
+                    }
+                  },
+                  "description": "Provides the client configuration settings for connecting to a SQL Server database using EntityFrameworkCore."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "type": "object",
+  "SourceSegments": "C:\\Users\\sazib\\.nuget\\packages\\aspire.microsoft.extensions.configuration.azureappconfiguration\\13.1.2\\ConfigurationSchema.json;C:\\Users\\sazib\\.nuget\\packages\\aspire.microsoft.entityframeworkcore.sqlserver\\13.1.2\\ConfigurationSchema.json"
+}
